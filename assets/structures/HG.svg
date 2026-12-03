@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="380" height="169" preserveAspectRatio="xMinYMin meet" viewBox="0 0 380 169" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>...</title>
+	<desc>...</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="380" height="169"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-169)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="0" y="0" width="380" height="169" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<path d="M 192,88 L 215,75 Z" style="stroke: rgb(14%,22%,29%); stroke-linecap: butt; stroke-width: 1.7;"/>
+			<path d="M 215,75 L 238,88 Z" style="stroke: rgb(14%,22%,29%); stroke-linecap: butt; stroke-width: 1.7;"/>
+			<path d="M 238,88 L 261,75 Z" style="stroke: rgb(14%,22%,29%); stroke-linecap: butt; stroke-width: 1.7;"/>
+			<path d="M 261,75 L 284,88 Z" style="stroke: rgb(14%,22%,29%); stroke-linecap: butt; stroke-width: 1.7;"/>
+			<path d="M 284,88 L 307,75 Z" style="stroke: rgb(14%,22%,29%); stroke-linecap: butt; stroke-width: 1.7;"/>
+			<path d="M 194.2,88 L 194.2,114 Z" style="stroke: rgb(14%,22%,29%); stroke-linecap: butt; stroke-width: 1.7;"/>
+			<path d="M 189.8,88 L 189.8,114 Z" style="stroke: rgb(14%,22%,29%); stroke-linecap: butt; stroke-width: 1.7;"/>
+			<text x="186.554" y="118" style="font-family: Helvetica-Bold; font-size: 14px;fill: rgb(63%,23%,25%); stroke:none;" transform="translate(0,236) scale(1,-1)">O</text>
+			<path d="M 192,88 L 168.407176,73.701319 Z" style="stroke: rgb(14%,22%,29%); stroke-linecap: butt; stroke-width: 1.7;"/>
+			<text x="148.892" y="64" style="font-family: Helvetica-Bold; font-size: 14px;fill: rgb(13%,35%,59%); stroke:none;" transform="translate(0,128) scale(1,-1)">NH</text>
+			<path d="M 148.962466,74.576315 L 130,87 Z" style="stroke: rgb(14%,22%,29%); stroke-linecap: butt; stroke-width: 1.7;"/>
+			<path d="M 130,87 L 99,68 Z" style="stroke: rgb(14%,22%,29%); stroke-linecap: butt; stroke-width: 1.7;"/>
+			<path d="M 96.845195,67.556364 L 102.231971,41.39202 Z" style="stroke: rgb(14%,22%,29%); stroke-linecap: butt; stroke-width: 1.7;"/>
+			<path d="M 101.154805,68.443636 L 106.541582,42.279293 Z" style="stroke: rgb(14%,22%,29%); stroke-linecap: butt; stroke-width: 1.7;"/>
+			<text x="100.554" y="30" style="font-family: Helvetica-Bold; font-size: 14px;fill: rgb(63%,23%,25%); stroke:none;" transform="translate(0,60) scale(1,-1)">O</text>
+			<path d="M 99,68 L 75.656851,80.732627 Z" style="stroke: rgb(14%,22%,29%); stroke-linecap: butt; stroke-width: 1.7;"/>
+			<text x="55.5" y="82" style="font-family: Helvetica-Bold; font-size: 14px;fill: rgb(63%,23%,25%); stroke:none;" transform="translate(0,164) scale(1,-1)">OH</text>
+		</g>
+	</g>
+</svg>
